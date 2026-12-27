@@ -1,22 +1,24 @@
 extends Node2D
 
-var vitalium: Vst3Instance
+var vitalium: AudioPluginHostInstance
 
 
 func _ready():
-	Vst3Server.vst3_ready.connect(_on_vst3_ready)
+	AudioPluginHostServer.plugin_ready.connect(_on_plugin_ready)
 
 
 func _update_volume(value):
-	vitalium.send_input_parameter_channel(462, value)
+	vitalium.set_input_parameter(462, value)
 
 
 func _update_unison_voices(value):
-	vitalium.send_input_parameter_channel(396, value)
+	vitalium.set_input_parameter(396, value)
 
 
-func _on_vst3_ready(_name):
-	vitalium = Vst3Server.get_instance(_name)
+func _on_plugin_ready(_name):
+	vitalium = AudioPluginHostServer.get_instance(_name)
+	if vitalium == null:
+		return
 
 	_update_volume(1)
 
