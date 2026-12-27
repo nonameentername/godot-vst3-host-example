@@ -2,11 +2,11 @@
 
 [ext_resource type="Script" uid="uid://cywqsrcgkdw77" path="res://main.gd" id="1_ig7tw"]
 
-[sub_resource type="AudioStreamVst3" id="AudioStreamVst3_ig7tw"]
+[sub_resource type="AudioStreamAudioPluginHost" id="AudioStreamAudioPluginHost_ig7tw"]
 
 [node name="Node2D" type="Node2D" unique_id=708425120]
 script = ExtResource("1_ig7tw")
 
 [node name="VitaliumSynthPlayer" type="AudioStreamPlayer" parent="." unique_id=1142027307]
-stream = SubResource("AudioStreamVst3_ig7tw")
+stream = SubResource("AudioStreamAudioPluginHost_ig7tw")
 autoplay = true

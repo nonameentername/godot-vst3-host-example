@@ -1,14 +1,14 @@
 godot-vst3-host-example
 =======================
 
-Simple example Godot project that uses [godot-vst3-host](https://github.com/nonameentername/godot-vst3-host/).
+Simple example Godot project that uses [godot-audio-plugin-host](https://github.com/nonameentername/godot-audio-plugin-host/) and [godot-vst3-host](https://github.com/nonameentername/godot-vst3-host/).
 
 Currently works with Godot v4.8 stable release.
 
 build
 -----
 
-1. Download depedencies
+1. Download dependencies
 ```
 godot --headless -s package.gd install
 ```
